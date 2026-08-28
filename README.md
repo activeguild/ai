@@ -3,6 +3,7 @@
 - [tripo3D](https://studio.tripo3d.ai/home?utm_source=google&utm_medium=cpc&utm_campaign=0709-studio-jp-3pc&utm_term=&gad_source=1&gad_campaignid=22769535089&gbraid=0AAAAA-fm6S4y8NIUu4wmzX4NZ_-sMbdyi&gclid=Cj0KCQiAiebIBhDmARIsAE8PGNJ3wbWk84hg7w6hmWudlTiF9Lb0d19_kUu3BcOeMc7NKO9nkMlpz58aAhILEALw_wcB)
 - [kaedim](https://www.kaedim3d.com/)
 - [MeshyAI](https://www.meshy.ai/)
+- [Luphra](https://www.luphra.com/)
 - [hynyuan 3D](https://3d-models.hunyuan.tencent.com/)
 - [Hunyuan 3D Engine](https://3d.hunyuanglobal.com/)
 - [hyper 3D](https://hyper3d.ai/?lang=ja)
